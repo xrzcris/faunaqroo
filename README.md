@@ -1,3 +1,7 @@
+Profe el notion solo quedo hasta la configuracion de primsa y la bd, ya no hice mas, si hizo falta algo aviseme :( no me repruebe
+
+
+
 <p align="center">
   <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
 </p>
